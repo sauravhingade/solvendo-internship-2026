@@ -1,0 +1,6 @@
+{
+  "expected_precision": 0.99,
+  "expected_recall": 0.92,
+  "expected_f1": 0.95,
+  "how_you_measured": "I used the 2,500-row labelled sample split by a fixed hash of the A record id into a dev half (1,225 A rows, 791 true pairs) and a holdout half, and I never read or evaluated the holdout labels. On dev I ran 5-fold cross-validation grouped by A id: weights were fitted on four folds and scored on the fifth, and the decision threshold (0.27, the middle of a flat F1 plateau from 0.20 to 0.34) was picked from the pooled out-of-fold predictions. That gave TP 732, FP 7, FN 59: precision 0.9905, recall 0.9254, F1 0.9569, with a bootstrap 95% interval over A rows of 0.9465 to 0.9668 for F1. Recall is capped at 0.9545 by the candidate generator, because 36 of 791 true pairs (mostly renamed companies with no usable corroboration) never become candidates. I rounded the claim down (0.99 / 0.92 / 0.95) because the abbreviation table, typo lists and caps were chosen while looking at dev, and because the hidden files are new data that I could not test on."
+}

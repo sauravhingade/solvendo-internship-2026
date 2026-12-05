@@ -1,0 +1,4 @@
+split=dev | matches.csv rows 30,668 (unique 30,668) | judged pairs (A in split key): 739 | not judged (A outside key sample): 29,929
+TP 732  FP 7  FN 59  | precision 0.9905  recall 0.9254  F1 0.9569  (truth pairs 791, key A rows 1225)
+A rows with a predicted match: 710 | with >=2 predicted B: 27 (key has 24 such A rows) | key A rows left unmatched by us: 515
+note: weights/threshold were fitted on dev, so this is IN-SAMPLE; the out-of-fold figures in results/fit_scoring_dev.txt are the honest dev estimate.

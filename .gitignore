@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+problem_a/data/*.csv
+problem_a/data/check_format.py
+problem_a/out/

@@ -1,0 +1,6 @@
+files opened by the full run (excluding the interpreter's own library files):
+   /tmp/67prlf7_
+   /tmp/tmpsmcqpl0z/m.csv
+   data/register_a.csv
+   data/register_b.csv
+label-file opens: none

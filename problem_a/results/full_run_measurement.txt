@@ -1,0 +1,3 @@
+A=50,000 B=50,000 candidates=91,405 matches=30,668 (tier-2 ref-only: 175) seconds={'candidates': 4.57, 'score_decide': 0.58, 'write': 0.01, 'total_in_process': 5.16}
+command: sh /home/claude/work/solvendo-problem-a/run.sh data/register_a.csv data/register_b.csv out/matches.csv
+exit code 0 | wall 5.24s (process start to exit, includes interpreter start-up and output write) | peak memory 183 MB via resource.getrusage(RUSAGE_CHILDREN).ru_maxrss | output 490,688 bytes

@@ -1,0 +1,2 @@
+OK: out/matches.csv is well-formed — 30,668 unique pairs.
+This says nothing about whether they are correct.

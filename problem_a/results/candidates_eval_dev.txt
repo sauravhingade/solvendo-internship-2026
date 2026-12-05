@@ -1,0 +1,59 @@
+== registers: A=50,000 rows, B=50,000 rows | config overrides: none | split: dev
+
+== timing: full pass = read CSV + city vocab + normalise + all blocks (no scoring), 5 runs, 1 process
+  run 1: wall 5.43s  cpu 5.36s | read 0.31  vocab 0.27  normalise 1.23  candidates 3.60 | peak RSS so far 188 MB
+  run 2: wall 5.48s  cpu 5.44s | read 0.35  vocab 0.32  normalise 1.26  candidates 3.50 | peak RSS so far 266 MB
+  run 3: wall 5.63s  cpu 5.56s | read 0.26  vocab 0.30  normalise 1.34  candidates 3.68 | peak RSS so far 267 MB
+  run 4: wall 5.31s  cpu 5.26s | read 0.28  vocab 0.29  normalise 1.12  candidates 3.57 | peak RSS so far 267 MB
+  run 5: wall 5.29s  cpu 5.26s | read 0.28  vocab 0.31  normalise 1.19  candidates 3.46 | peak RSS so far 267 MB
+  per-block seconds (last run): {'ref': 0.02, 'name': 0.27, 'token': 3.04, 'date': 0.06, 'addr': 0.05}
+  wall min/median/max: 5.29 / 5.43 / 5.63 s
+
+== labels (dev): 1,225 A rows in key (460 with no match), 791 true pairs
+
+== candidate set: 91,405 pairs total
+  candidates per A row: mean 1.83  median 2.0  p95 4  p99 7  max 27  | A rows with 0 candidates: 7,722 (15.4%)
+  per block (pairs proposing / pairs ONLY this block proposed):
+    ref           2,580 /       117
+    name         29,937 /         0
+    token        85,767 /    55,531
+    date          9,135 /     1,717
+    addr          9,908 /     3,650
+  candidates for the 1,225 dev A rows: 2,294 (candidate precision, info only: 0.329)
+
+== candidate-generation RECALL on dev: 755/791 = 0.9545
+  by block (alone / lost if this block were removed):
+    ref       alone   67 (0.085)   uniquely-found    1 (0.0013)
+    name      alone  712 (0.900)   uniquely-found    0 (0.0000)
+    token     alone  729 (0.922)   uniquely-found    8 (0.0101)
+    date      alone  198 (0.250)   uniquely-found   12 (0.0152)
+    addr      alone  152 (0.192)   uniquely-found    8 (0.0101)
+
+== missed dev pairs: 36 by category
+      28  no shared name token (renamed-like)
+       5  only 1 shared token
+       3  empty name on a side
+  corroborating evidence present in the MISSED pairs (same full date reading / same address / same ref):
+    only 1 shared token: {('none',): 5}
+    no shared name token (renamed-like): {('none',): 27, ('date',): 1}
+    empty name on a side: {('none',): 3}
+  [only 1 shared token] corroboration present: none
+    A001216 'Lintel Logistics Ltda' BR 'Sao Paulo' ''
+    B046661 'Lintel Imports Infrastructure Ltda' BR '' '1981'
+  [no shared name token (renamed-like)] corroboration present: none
+    A003128 'BHARITH TRADING LTDA' BR 'Sao Paulo' '01/12/1970'
+    B043263 'Solyer Brothers Motors Ltda' BR 'Sao Paulo' ''
+  [empty name on a side] corroboration present: none
+    A007542 '' BR '' ''
+    B011365 'Bharan & Sons Steel Ltda' BR 'Belo Horizonte' ''
+
+== largest posting lists / groups, caps and skips (from the last timed run)
+  token repair: {'edit1': 2026, 'ambiguous_edit1': 57, 'truncation': 25, 'dictionary_tokens': 478, 'suspect_tokens': 2506, 'min_df': 100, 'rows_changed': 3416} | examples: [('aadhesives', 'adhesives'), ('aagro', 'agro'), ('aallied', 'allied'), ('aalloys', 'alloys'), ('aand', 'and'), ('ables', 'cables'), ('acbles', 'cables'), ('ackaging', 'packaging'), ('acstings', 'castings'), ('addhesives', 'adhesives'), ('adesives', 'adhesives'), ('adheesives', 'adhesives')]
+  token stats: {'distinct_tokens_both_sides': 580, 'eligible': 522, 'est_work_sum_dfA_dfB': 5887692, 'pairs_examined': 5887658}
+  skipped: {'ref_groups': 0, 'name_groups': 0, 'token_over_cap': 58, 'token_dropped_for_work_budget': 0, 'date_values': 0, 'addr_groups': 0}
+  ref_groups(A,B): [(2, 1, '96096840'), (2, 1, '94712064'), (2, 1, '94333598'), (2, 1, '93837106'), (2, 1, '88182328')]
+  name_groups(A,B): [(5, 1, 'hiraoda united forgings'), (4, 3, 'bharell group cables'), (4, 2, 'yashan trading'), (4, 2, 'kalavi adhesives'), (4, 2, 'equinox united chemicals')]
+  eligible_postings(B): [(147, 'halyx'), (143, 'transom'), (142, 'yasheen'), (141, 'shantind'), (140, 'prasust'), (139, 'varara'), (139, 'torara'), (139, 'kaloda')]
+  over_cap_tokens(dfA+dfB): [(12935, 'and'), (6684, 'group'), (6683, 'imports'), (6650, 'allied'), (6582, 'exports'), (6558, 'brothers'), (6542, 'overseas'), (6534, 'united')]
+  date_groups(B): [(8, 20070910), (8, 20041008), (8, 19960703), (8, 19721112), (8, 19601206)]
+  addr_groups(A,B): [(4, 3, '328 works singapore'), (4, 2, '395 export promotion zone hamburg'), (4, 2, '393 chambers singapore'), (4, 1, '380 commerce house singapore'), (4, 1, '36 chambers singapore')]

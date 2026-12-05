@@ -1,0 +1,47 @@
+dev A rows 1225 | dev true pairs 791
+tier 1 (name-vouched: name block OR shares a distinctive token) candidates 2163: true 731, false 1432
+tier 2 (ref/date/addr-only) candidates 131: rule 'equal registry digits' accepts TP 5 FP 0; rejects 19 true / 107 false
+true pairs not in the candidate set at all: 36
+
+l2=1.0 | out-of-fold best F1 0.9569; thresholds within 0.001 of best: 0.2..0.34 -> chosen 0.27
+
+threshold  TP   FP   FN   precision recall  F1      (5-fold out-of-fold, dev only)
+  0.17     733   10   58   0.9865   0.9267  0.9557
+  0.22     732    8   59   0.9892   0.9254  0.9562
+  0.25     732    7   59   0.9905   0.9254  0.9569
+  0.26     732    7   59   0.9905   0.9254  0.9569
+  0.27*    732    7   59   0.9905   0.9254  0.9569
+  0.28     731    6   60   0.9919   0.9241  0.9568
+  0.29     731    6   60   0.9919   0.9241  0.9568
+  0.30     730    6   61   0.9918   0.9229  0.9561
+  0.32     730    6   61   0.9918   0.9229  0.9561
+  0.37     729    6   62   0.9918   0.9216  0.9554
+  0.40     728    6   63   0.9918   0.9204  0.9548
+  0.50     728    5   63   0.9932   0.9204  0.9554
+  0.60     726    5   65   0.9932   0.9178  0.9540
+  0.70     724    5   67   0.9931   0.9153  0.9526
+  0.80     723    5   68   0.9931   0.9140  0.9519
+  0.90     718    4   73   0.9945   0.9077  0.9491
+
+bootstrap 95% interval over dev A rows (1000 resamples, seed fixed) at 0.27: P [0.9838, 0.9972]  R [0.9074, 0.9428]  F1 [0.9465, 0.9668]
+
+in-sample (optimistic) at 0.27: TP 732 FP 7 FN 59 P 0.9905 R 0.9254 F1 0.9569
+
+learned weights (log-odds), full dev fit:
+  name_wjac                +2.053
+  name_exact               +5.972
+  legal_missing            +2.173
+  legal_conflict           -1.366
+  jur_agree                +0.553
+  city_agree               +0.809
+  city_conflict            -1.821
+  addr_equal               +1.170
+  year_agree               +1.985
+  year_conflict            -1.830
+  full_date_agree          +1.799
+  ref_equal                +0.758
+  ref_conflict             -0.549
+  BIAS                     -5.382
+  jur_conflict             -4.000  (fixed prior, not fitted)
+
+wrote reconciler/weights.py
