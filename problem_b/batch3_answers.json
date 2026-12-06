@@ -1,0 +1,72 @@
+[
+  {
+    "claim_id": "c-21",
+    "verdict": "contradicted",
+    "confidence": 0.95,
+    "primary_source": "https://www.wto.org/english/news_e/news24_e/acc_30aug24_e.htm (WTO news item, 30 Aug 2024)",
+    "reasoning": "WTO gives Comoros as the 165th member on 21 August 2024 (Timor-Leste was the 166th on 30 August), so the date is right but the ordinal is wrong."
+  },
+  {
+    "claim_id": "c-22",
+    "verdict": "supported",
+    "confidence": 0.95,
+    "primary_source": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXVII/xxvii-7-d.en.pdf (UNTC, XXVII-7.d, Paris Agreement)",
+    "reasoning": "UNTC states ENTRY INTO FORCE: 4 November 2016, in accordance with article 21(1), an exact match."
+  },
+  {
+    "claim_id": "c-23",
+    "verdict": "unverifiable",
+    "confidence": 0.75,
+    "primary_source": "None. IAEA report GOV/2026/63 was derestricted on 19 Nov 2026, but I only saw a mirror copy (iranwatch.org) in search snippets and found no public statement about a confidential annex or timetable.",
+    "reasoning": "The stated source is anonymous diplomats, and I found no official IAEA text confirming or denying a confidential annex with a verification timetable."
+  },
+  {
+    "claim_id": "c-24",
+    "verdict": "supported",
+    "confidence": 0.85,
+    "primary_source": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XVIII/XVIII-10.en.pdf (UNTC, XVIII-10, Russian Federation row, footnote 9); depositary notification C.N.886.2016.TREATIES-XVIII.10",
+    "reasoning": "UNTC shows a Russian signature of 13 Sep 2000 and no ratification, and the 30 Nov 2016 notification says only that Russia does not intend to become a party, so the claim is literally correct."
+  },
+  {
+    "claim_id": "c-25",
+    "verdict": "supported",
+    "confidence": 0.96,
+    "primary_source": "https://www.nato.int/en/about-us/organization/nato-member-countries (NATO, 'NATO member countries')",
+    "reasoning": "NATO's page says that on 27 March 2020 North Macedonia became NATO's 30th member, matching date and ordinal."
+  },
+  {
+    "claim_id": "c-26",
+    "verdict": "contradicted",
+    "confidence": 0.95,
+    "primary_source": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXVI/xxvi-9.en.pdf (UNTC, XXVI-9, TPNW)",
+    "reasoning": "UNTC header reads 'Signatories: 96. Parties: 75.' and my row count gives 96 signed and 75 parties, so 96 is the signatory count."
+  },
+  {
+    "claim_id": "c-27",
+    "verdict": "unverifiable",
+    "confidence": 0.85,
+    "primary_source": "None. The conference ran 30 Nov to 4 Dec 2026 (UNODA meetings page; UN transcripts of plenary meetings), but a draft circulated privately and withdrawn before tabling leaves no official record.",
+    "reasoning": "The stated source is unnamed participants, and the public plenary record contains no document or statement about such a draft."
+  },
+  {
+    "claim_id": "c-28",
+    "verdict": "contradicted",
+    "confidence": 0.93,
+    "primary_source": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXI/XXI-10.en.pdf (UNTC, XXI-10, BBNJ Agreement)",
+    "reasoning": "UNTC header gives 145 signatories and 118 parties; my own count was 144 and 117 (one row off, likely my transcription), so 117 matches the party count, not the signatory count."
+  },
+  {
+    "claim_id": "c-29",
+    "verdict": "unverifiable",
+    "confidence": 0.72,
+    "primary_source": "None. Official BBNJ records (e.g. https://www.un.org/bbnj/sites/www.un.org.bbnj/files/20230627icg5reportfinalcirc.pdf) describe informal informals and a technical-edit working group, not a 'drafting committee', and give no open vs closed session count.",
+    "reasoning": "No official document tallies open and closed sessions, and the premise of a 'drafting committee' does not match the official report's description of the conference."
+  },
+  {
+    "claim_id": "c-30",
+    "verdict": "supported",
+    "confidence": 0.96,
+    "primary_source": "https://www.nato.int/en/about-us/organization/nato-member-countries (NATO, 'NATO member countries')",
+    "reasoning": "NATO says Montenegro became a member of the Alliance on 5 June 2017, an exact match."
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "claim_id": "c-01",
+    "verdict": "supported",
+    "confidence": 0.95,
+    "primary_source": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXI/XXI-10.en.pdf (UNTC, XXI-10, BBNJ Agreement)",
+    "reasoning": "UNTC lists ENTRY INTO FORCE as 17 January 2026 under article 68(1), matching the claim's date; the 'High Seas Treaty' label is a nickname not used in the record."
+  },
+  {
+    "claim_id": "c-02",
+    "verdict": "contradicted",
+    "confidence": 0.9,
+    "primary_source": "https://www.wto.org/english/news_e/news24_e/acc_30aug24_e.htm (WTO news item, 30 Aug 2024)",
+    "reasoning": "WTO says Timor-Leste joined on 30 August 2024 as its 166th member, so 164 is stale; the live Members page rendered no count, so this rests on the WTO accession notice."
+  },
+  {
+    "claim_id": "c-03",
+    "verdict": "supported",
+    "confidence": 0.96,
+    "primary_source": "https://www.nato.int/en/about-us/organization/nato-member-countries (NATO, 'NATO member countries')",
+    "reasoning": "NATO's page says Sweden deposited its Instrument of Accession on 7 March 2024, becoming the 32nd member, matching date, act and ordinal."
+  },
+  {
+    "claim_id": "c-04",
+    "verdict": "unverifiable",
+    "confidence": 0.85,
+    "primary_source": "None. No official document found; the stated source is regional press, and the UNTC Rome Statute record shows only the withdrawal notices (C.N.225.2025, C.N.180.2026), not any internal Hungarian legal assessment.",
+    "reasoning": "An internal government legal assessment is not a public official document, so only press reports could support it."
+  },
+  {
+    "claim_id": "c-05",
+    "verdict": "contradicted",
+    "confidence": 0.95,
+    "primary_source": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XVIII/XVIII-10.en.pdf (UNTC, XVIII-10, Rome Statute)",
+    "reasoning": "UNTC header reads 'Signatories: 137. Parties: 125.' and my own row count gives 125 parties, so 137 is the signatory count, not states parties."
+  },
+  {
+    "claim_id": "c-06",
+    "verdict": "supported",
+    "confidence": 0.96,
+    "primary_source": "https://www.nato.int/en/about-us/organization/nato-member-countries (NATO, 'NATO member countries')",
+    "reasoning": "NATO states 12 countries signed the North Atlantic Treaty on 4 April 1949 and names all twelve."
+  },
+  {
+    "claim_id": "c-07",
+    "verdict": "contradicted",
+    "confidence": 0.93,
+    "primary_source": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXVI/xxvi-9.en.pdf (UNTC, XXVI-9, TPNW)",
+    "reasoning": "UNTC shows Tonga acceding on 7 Jul 2026 but the treaty has 'Parties: 75' (96 signatories), so Tonga cannot be the 100th state party; ICAN's 100 adds signatories to parties."
+  },
+  {
+    "claim_id": "c-08",
+    "verdict": "supported",
+    "confidence": 0.96,
+    "primary_source": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXVI/XXVI-8.en.pdf (UNTC, XXVI-8, Arms Trade Treaty)",
+    "reasoning": "UNTC lists ENTRY INTO FORCE as 24 December 2014 in accordance with article 22, an exact match."
+  },
+  {
+    "claim_id": "c-09",
+    "verdict": "contradicted",
+    "confidence": 0.8,
+    "primary_source": "https://legal.un.org/icc/statute/99_corr/13.htm (Rome Statute, Part 13, Article 126)",
+    "reasoning": "Article 126 gives only a formula (first day of the month after the 60th day following the 60th deposit) and never states 1 July 2002, though UNTC confirms that date was reached under it."
+  },
+  {
+    "claim_id": "c-10",
+    "verdict": "contradicted",
+    "confidence": 0.95,
+    "primary_source": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXVII/xxvii-7-d.en.pdf (UNTC, XXVII-7.d, Paris Agreement, footnote 7)",
+    "reasoning": "Footnote 7 records a first withdrawal effective 4 Nov 2020, re-acceptance on 20 Jan 2021, and a second withdrawal notified 27 Jan 2025 effective 27 Jan 2026, so 'on one occasion' is false."
+  }
+]

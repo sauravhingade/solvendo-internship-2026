@@ -1,0 +1,5 @@
+{
+  "expected_correct": 27,
+  "expected_brier": 0.157,
+  "how_you_measured": "I checked each claim against the official document it names (UN Treaty Collection status pages, treaty texts, WTO and NATO pages) and gave a verdict plus a confidence. Expected correct is the sum of my stated confidences; expected Brier is computed from those confidences with the task formula, assuming they are calibrated. Claims resting only on anonymous or confidential sources are marked unverifiable."
+}

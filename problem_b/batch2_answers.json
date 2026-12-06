@@ -1,0 +1,72 @@
+[
+  {
+    "claim_id": "c-11",
+    "verdict": "supported",
+    "confidence": 0.95,
+    "primary_source": "https://www.wto.org/english/thewto_e/acc_e/a1_timor_leste_e.htm (WTO Accessions: Timor-Leste); https://www.wto.org/english/news_e/news24_e/acc_30aug24_e.htm",
+    "reasoning": "WTO says Timor-Leste became the 166th member on 30 August 2024 (Comoros was the 165th, on 21 August 2024), matching the claim's date."
+  },
+  {
+    "claim_id": "c-12",
+    "verdict": "unverifiable",
+    "confidence": 0.9,
+    "primary_source": "None. The stated source is anonymous trade diplomats describing a closed-door General Council session; no official record of private delegation positions exists.",
+    "reasoning": "A claim about what delegations privately indicated in a closed session cannot be checked against any public WTO document."
+  },
+  {
+    "claim_id": "c-13",
+    "verdict": "supported",
+    "confidence": 0.92,
+    "primary_source": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XVIII/XVIII-10.en.pdf (UNTC, XVIII-10, entry and footnote 12)",
+    "reasoning": "UNTC lists a US signature of 31 Dec 2000 with no ratification, and footnote 12 records only a 6 May 2002 'does not intend to become a party' letter, with no later change."
+  },
+  {
+    "claim_id": "c-14",
+    "verdict": "contradicted",
+    "confidence": 0.96,
+    "primary_source": "https://www.nato.int/en/about-us/organization/nato-member-countries (NATO, 'NATO member countries')",
+    "reasoning": "NATO gives Finland as 4 April 2023 (31st member) and Sweden as 7 March 2024 (32nd), so 'both in 2023' is false for Sweden."
+  },
+  {
+    "claim_id": "c-15",
+    "verdict": "supported",
+    "confidence": 0.96,
+    "primary_source": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXVI/xxvi-9.en.pdf (UNTC, XXVI-9, TPNW)",
+    "reasoning": "UNTC states ENTRY INTO FORCE: 22 January 2021, in accordance with article 15, an exact match."
+  },
+  {
+    "claim_id": "c-16",
+    "verdict": "contradicted",
+    "confidence": 0.93,
+    "primary_source": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXVI/xxvi-9.en.pdf (UNTC, XXVI-9, Tonga row)",
+    "reasoning": "Tonga's row shows only '7 Jul 2026 a' (accession) with an empty signature column, so it neither signed nor ratified."
+  },
+  {
+    "claim_id": "c-17",
+    "verdict": "contradicted",
+    "confidence": 0.95,
+    "primary_source": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXVI/XXVI-8.en.pdf (UNTC, XXVI-8, Arms Trade Treaty)",
+    "reasoning": "UNTC header reads 'Signatories: 130. Parties: 118.' and my row count gives 118 parties, so 130 is the signatory count."
+  },
+  {
+    "claim_id": "c-18",
+    "verdict": "unverifiable",
+    "confidence": 0.7,
+    "primary_source": "None. UN budget documents exist (A/80/400, A/80/6 Sect. 8) but I did not find or open any entry giving staffing for a 'treaty depositary section'.",
+    "reasoning": "Staffing of one Secretariat unit is not in a treaty text, UNTC record, or WTO/NATO page, and the budget reports I reached show post changes only at Office of Legal Affairs level."
+  },
+  {
+    "claim_id": "c-19",
+    "verdict": "contradicted",
+    "confidence": 0.95,
+    "primary_source": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXI/XXI-10.en.pdf (UNTC, XXI-10, quoting article 68(1))",
+    "reasoning": "Article 68(1) says entry into force is 120 days after the sixtieth instrument, not 60; 19 Sep 2025 plus 120 days is 17 Jan 2026."
+  },
+  {
+    "claim_id": "c-20",
+    "verdict": "supported",
+    "confidence": 0.95,
+    "primary_source": "https://treaties.un.org/doc/Publication/CN/2019/CN.314.2019-Frn.pdf (C.N.314.2019.TREATIES-XXVI.8); https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXVI/XXVI-8.en.pdf (footnote 3)",
+    "reasoning": "A US communication received 18 July 2019 says it does not intend to become a party and has no legal obligations from its signature of 25 September 2013, matching all three parts."
+  }
+]
